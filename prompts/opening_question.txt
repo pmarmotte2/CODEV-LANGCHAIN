@@ -1,3 +1,0 @@
-Commence la discussion en tant que client.
-Base-toi sur l'evolution ou la correction fournie et pose la premiere question utile au developpeur.
-Ne demande pas de salutation ni de confirmation generale.
