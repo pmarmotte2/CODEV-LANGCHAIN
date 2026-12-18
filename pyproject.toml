@@ -1,0 +1,9 @@
+[project]
+name = "codev-langchain"
+version = "0.1.0"
+description = "Model-free forward-chaining rules engine with provenance and retraction"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

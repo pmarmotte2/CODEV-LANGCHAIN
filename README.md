@@ -1,5 +1,27 @@
 # CODEV - Assistant de cadrage fonctionnel pilote par IA
 
+## Licence
+
+Ce repository est distribue sous licence MIT. Voir [LICENSE](LICENSE).
+
+## Moteur de regles sans modele
+
+Le livrable principal de cette branche est le module autonome `rules_engine/`.
+Il fournit un moteur de regles a chaînage avant, un langage de conditions et de
+conclusions, des packs de regles par persona, des traces reliant chaque
+question a ses regles et faits parents, ainsi qu'une retraction incrementale
+recalculant exactement la fermeture obtenue depuis zero.
+
+Le moteur ne depend ni de LangChain, ni d'un fournisseur LLM, ni de cle API.
+Le pack `excel_export_questions()` produit l'ensemble exact des dix questions
+du scenario `demo/use_case_export_contrats_rouges.txt`. Les tests dans
+`tests/test_rules_engine.py` verifient cette sortie et comparent des sequences
+aleatoires d'ajout/retrait a une recomputation complete.
+
+L'application CODEV LLM historique et ses integrations LangChain/OpenAI,
+Anthropic, Gemini, Azure et Ollama sont conservees comme code de reference et
+ne font pas partie des sessions ni des dependances du moteur de regles.
+
 Application web locale qui aide a challenger une evolution ou une correction avant developpement.
 CODEV simule un atelier de cadrage avec plusieurs profils client, detecte les zones floues du besoin, puis produit un score de maturite et un rapport de cadrage exploitable par une equipe projet.
 
